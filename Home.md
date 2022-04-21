@@ -7,10 +7,6 @@ expressions as an input.  Its input file is very similar to input of standard
 only tables and pattern matching C++-function as files, which can be included into the rest
 analyzer's implementation.
 
-This README file briefly describes this tool and can be not up-do-date, it is also gives guidelines
-how to use this stuff.  For more detailed information see
-[wiki](https://github.com/gbuzykin/lexegen/wiki) pages.
-
 ## A Simple Usage Example
 
 Assume that we already have built this tool as `lexegen` executable, and we want to create a simple
